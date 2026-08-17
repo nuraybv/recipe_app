@@ -5,7 +5,7 @@ import '../repositories/recipe_repository.dart';
 import '../widgets/error_view.dart';
 import '../widgets/loading_view.dart';
 import '../widgets/recipe_card.dart';
-import '../screens/recipe_detail_screen.dart';
+import 'recipe_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final RecipeRepository repository;

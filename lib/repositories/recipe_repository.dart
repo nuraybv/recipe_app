@@ -5,8 +5,8 @@ class RecipeRepository {
   final ApiService _apiService;
 
   RecipeRepository({
-    required ApiService apiService,
-  }) : _apiService = apiService;
+    required this._apiService,
+  });
 
   Future<List<Recipe>> getRecipes({
     required int limit,
